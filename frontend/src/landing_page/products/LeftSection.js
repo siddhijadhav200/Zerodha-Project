@@ -1,5 +1,5 @@
 import React from "react";
-
+import { Link } from "react-router-dom";
 function LeftSection({
   imageURL,
   productName,
@@ -26,11 +26,11 @@ function LeftSection({
           </div>
           <div className="mt-3">
             <a href={googlePlay}>
-              <img src="media/images/googlePlayBadge.svg" />
+              <img src="/images/googlePlayBadge.svg" />
             </a>
             <a href={appStore}>
               <img
-                src="media/images/appstoreBadge.svg"
+                src="/images/appstoreBadge.svg"
                 style={{ marginLeft: "50px" }}
               />
             </a>

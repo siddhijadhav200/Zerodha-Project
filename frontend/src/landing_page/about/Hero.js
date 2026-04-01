@@ -57,3 +57,8 @@ function Hero() {
 }
 
 export default Hero;
+
+// git add .
+// git commit -m "your message"
+// git push
+
