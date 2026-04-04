@@ -19,6 +19,8 @@ const app = express();
 app.use(cors());
 app.use(bodyParser.json());
 
+// ---------------------------------------------
+
 app.get("/addHoldings", async (req, res) => {
   let tempHoldings = [
     {
@@ -187,7 +189,7 @@ app.get("/addPositions", async (req, res) => {
   });
   res.send("Done!");
 });
-
+// ----------------------
 app.get("/allHoldings", async (req, res) => {
   let allHoldings = await HoldingsModel.find({});
   res.json(allHoldings);
